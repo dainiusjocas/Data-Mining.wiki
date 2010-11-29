@@ -7,6 +7,9 @@ The algorithm works as listed below:
   3. Chooses the center nodes from each cluster and repeats those steps until the algorithm converges.
 
 An example, how the algorithm works:
-[[K-means|http://home.dei.polimi.it/matteucc/Clustering/tutorial_html/AppletKM.html]]
+[[K-means example|http://home.dei.polimi.it/matteucc/Clustering/tutorial_html/AppletKM.html]]
+
+An explanation of the paper given in a course page:
+[[K-means description|http://home.dei.polimi.it/matteucc/Clustering/tutorial_html/kmeans.html]]
 
 
