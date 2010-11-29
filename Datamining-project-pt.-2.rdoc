@@ -1,0 +1,19 @@
+=DM project part 2 overview
+
+The goal of this project is to implement K-means and DBSCAN clustering algorithms using Ruby.
+The parameters for those algorithms has not to be hard-coded, so the user could easily choose them.
+The user interface can be a simple one eg. command line. Putting the thing on web would be an advantage.
+
+Deliverables of the project:
+
+*Code* - has to be nice, commented, working :)
+
+*Report* has to contain those things:
+
+* The architecture of the code (main classes and how they are connected);
+* The user interface (how to interact with the program); 
+* An explanation of the additional methods you have implemented if there are any (e.g., noise removal);
+* Results using different parameters of the algorithms;
+* Comparison of the algorithms;
+* A detailed analysis of the pros and cons of each algorithm;
+*User* *manual* - guidelines how to use the program
