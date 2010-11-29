@@ -1,0 +1,8 @@
+=Description of K-Means algorithm
+
+The algorithm works as listed below:
+  1. Chooses _n_ random points from the given dataset and calculates the distances of other elements from those points. 
+  2. Creates _n_ clusters according to distance measures
+  3. Chooses the center nodes from each cluster and repeats those steps until the algorithm converges.
+
+
