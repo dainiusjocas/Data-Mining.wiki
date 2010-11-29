@@ -16,4 +16,5 @@ Deliverables of the project:
 * Results using different parameters of the algorithms;
 * Comparison of the algorithms;
 * A detailed analysis of the pros and cons of each algorithm;
+
 *User* *manual* - guidelines how to use the program
