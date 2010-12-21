@@ -1,0 +1,39 @@
+This page describes how to use branching with git. I assume that you're working in some shell and you've already navigated to project directory.
+
+== Basic Commands
+First of all we need to know what kind of branches do we already have. Just type in: 
+```text
+git branch
+```
+and you will have a list of all branches. 
+
+Then it is common to create a new branch for your project. You can achieve that by typing:
+```text 
+git branch [branch_name]
+```
+new branch is created.
+
+If you want to switch immediately after creation of the new branch we can type:
+```text
+git branch -b [branch_name]
+```
+and you're working in a new branch.
+
+There might be cases where you need to delete branch. In this case type in:
+```text
+git branch -d [branch_name]
+```
+and the branch is deleted.
+
+== Push New Branch to github.com
+Now You are able to create a new branch. So probably You want to store it on github. Then just type in:
+```text
+git push origin [branch_name]
+```
+and You have your new branch on github.
+
+== Switching Between Branches
+You're working on one branch, but suddenly You feel the immediate need to switch to another one. There is a solution - type in:
+```text
+git checkout [branch_name]
+```
