@@ -37,3 +37,9 @@ You're working on one branch, but suddenly You feel the immediate need to switch
 ```text
 git checkout [branch_name]
 ```
+
+== Rename Branch
+Sometimes You might find that the name of the branch is not suitable for what You're doing, so You need to rename it. Procedure of renaming is extremely simple:
+```text
+git branch -m [name_of_old_branch] [new_name_for_old_branch]
+```
