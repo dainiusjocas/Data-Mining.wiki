@@ -4,25 +4,38 @@ The program has only command line interface, so following tutorial will be based
 
 Format of command  with which You can run the program is the following:
 ```text
-ruby main.rb [input_file] [output_file] [name_of_algorithm] [options_for_algorithm]
+./cluster [input_file] [output_file] [name_of_algorithm] [options_for_algorithm]
 ```
 Where:
-* [input_file] - the file where you keep the tuples for clustering. P.S. About the structure of the file there will be another page.
+
+* [input_file] - the file where you keep the tuples for clustering. About the structure of the file there will be another page.
 
 * [output_file] - file where you'll get clusterized dataset. About structure of the output file there will be another wiki page.
 
 * [name_of_the_algorithm] - two possibilities: "k_means" or "db_scan".
 
-* [Options] for k_means algorithm 
+* [Options] for k_means algorithm :
 
 ** number_of_cluster - number how many clusters you want to have. Minimum is 1 maximum is how many tuples you have.
 
-** [distance_level] - number which tells the program what kind of distance to count (e.g. 1 - manhatann, 2 - euclidean, and so on). Minimal value is 1 maximal is infinity.
+** [distance_level] - number which tells the program what kind of distance to count (e.g. 1 - manhatann, 2 - euclidean, and so on). Minimal value is 1.
 
-* [Options] for db-scan algorithm
+* [Options] for db-scan algorithm:
 
-** min_distance or radius -TODO
+** min_distance or radius - max distance between tuples that should be contained in one cluster. MIn is 0, max  1.
 
-** number_of_points - TODO
+** number_of_points - minimum number of tuples in radius. Minimal number is 1. The more you provide the more precise clusters you'll have.
 
-Examples: TODO
+Examples: 
+
+* To run k_means clustering algorithm execute this command:
+```text
+./cluster dataset.txt result.txt k_means 3 2
+```
+This command tells program that it should load dataset from "dataset.txt" file, cluster loaded dataset with "k_means" algorithm to 3 clusters using "2" ~euclidean distance computations, and put clustered dataset to "result.txt" file.
+
+* To run db_scan clustering algorithm execute this command:
+```text
+./cluster dataset.txt result.txt db_scan 0.2 5
+```
+This command tells program that it should load dataset from "dataset.txt" file, cluster loaded dataset with "db_scan" algorithm with radius parameter equal to "0.2" and the number_of_points in radius equal to "5", and write clustered dataset to "result.txt" file.
