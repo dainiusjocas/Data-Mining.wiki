@@ -25,4 +25,4 @@ With k-means algorithm at the end of the file three blocks of additional informa
 With dbscan algorithm at the end of the file you get two blocks of information in the following order.
 
 * In the first block there are sizes of clusters described. E.g. ```Cluster number 2 has 7 elements```. NOTE: Cluster nr 0 always contains outlier tuples.
-* In the third block there is the information about the execution time of the clustering. E.g. ```Duration of execution of algorithm was 0.062263 seconds```.
+* In the second block there is the information about the execution time of the clustering. E.g. ```Duration of execution of algorithm was 0.062263 seconds```.
