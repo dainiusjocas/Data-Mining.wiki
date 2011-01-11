@@ -10,7 +10,7 @@ Common part for both k-means and dbscan algorithms is at the begining of the out
 * In the second line there are types of the attributes of the tuples given in the input file;
 * In next lines there are tuples where their values are separated with comma **but there are one comma more than in the line of names or types**. The reason of this is that after this comma is written another number which is the identifier of cluster. 
 
-Identifiers of clusters are numbers starting from 0 to the ```[number_of_clusters]``` parameter you provided to the program.
+Identifiers of clusters are numbers starting from 0 to the ```[number_of_clusters]``` parameter minus 1 you provided to the program.
 
 ##K-means
 
@@ -24,5 +24,5 @@ With k-means algorithm at the end of the file three blocks of additional informa
 
 With dbscan algorithm at the end of the file you get two blocks of information in the following order.
 
-* In the first block there are sizes of clusters described. E.g. ```Cluster number 2 has 7 elements```.
+* In the first block there are sizes of clusters described. E.g. ```Cluster number 2 has 7 elements```. NOTE: Cluster nr 0 always contains outlier tuples.
 * In the third block there is the information about the execution time of the clustering. E.g. ```Duration of execution of algorithm was 0.062263 seconds```.
