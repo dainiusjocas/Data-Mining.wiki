@@ -1,0 +1,28 @@
+This page will explain you how to use program which can be used for clustering datasets. It has two algorithms to cluster dataset.
+
+The program has only command line interface, so following tutorial will be based on assumtion that you're using some shell.
+
+Format of command  with which You can run the program is the following:
+```text
+ruby main.rb [input_file] [output_file] [name_of_algorithm] [options_for_algorithm]
+```
+Where:
+* [input_file] - the file where you keep the tuples for clustering. P.S. About the structure of the file there will be another page.
+
+* [output_file] - file where you'll get clusterized dataset. About structure of the output file there will be another wiki page.
+
+* [name_of_the_algorithm] - two possibilities: "k_means" or "db_scan".
+
+* [Options] for k_means algorithm 
+
+** number_of_cluster - number how many clusters you want to have. Minimum is 1 maximum is how many tuples you have.
+
+** [distance_level] - number which tells the program what kind of distance to count (e.g. 1 - manhatann, 2 - euclidean, and so on). Minimal value is 1 maximal is infinity.
+
+* [Options] for db-scan algorithm
+
+** min_distance or radius -TODO
+
+** number_of_points - TODO
+
+Examples: TODO
