@@ -4,8 +4,8 @@ How to install Ruby depends on which operating system You're working:
 
 * Linux/Unix: run the command  ```text sudo apt-get install ruby-full```
 
-* Windows: download instaler from [[http://rubyinstaller.org/downloads/]]
+* Windows: download installer from [[http://rubyinstaller.org/downloads/]]
 
-* MacOS: Ruby 1.8.6 is fully supported in Mac OS X Leopard by default nothing more is needed.
+* MacOS: See a detailed guide [Install Ruby on a Mac](https://mac.install.guide/ruby/index.html)
 
 After installation You'll be able to use ruby as a command line tool. Example of ussage: ```test ruby script_name.rb ```
